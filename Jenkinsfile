@@ -10,7 +10,7 @@ node {
     }
 
     stage('Run Image') {
-        docker.image ('nginx:latest').withRun('-p 80:80') { c ->
+        docker.image ('zak/nginx').withRun('-p 80:80') { c ->
         sh 'docker ps'
         sh 'curl localhost'
         }
